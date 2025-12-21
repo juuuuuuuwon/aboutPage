@@ -126,11 +126,6 @@ body{
 
 .bg-white{background-color: white;}
 
-.imgSize{
-    width:6rem;
-    height:100%;
-}
-
 a{
     color: black;
     text-decoration: none;
@@ -179,11 +174,23 @@ footer p{padding: 5px 6px;}
 }
 
 
+.imgsizeBox{
+    width: 100%;
+}
+
+.imgsize{
+    width: 100%;
+    object-fit: contain;
+}
+
+
+
 
 @media(max-width:768px){
 
 
-        *{
+   
+    *{
         margin : 0px;
         padding: 0px;
     }
@@ -193,7 +200,6 @@ footer p{padding: 5px 6px;}
     }
 
     #container{
-
         width: 100%;
         margin: 0 auto;
         display: flex;
@@ -204,7 +210,6 @@ footer p{padding: 5px 6px;}
         background-color: #f7f6f3;
     }
 
-        
     .row{
         width: 100%;
         display:flex;
@@ -215,6 +220,9 @@ footer p{padding: 5px 6px;}
         display:flex;
         justify-content: space-between;
     }
+    
+
+
 
     .col1{width: 4%; padding:0.2rem;}
     .col2{width: 8%; padding: 0.2rem;}
@@ -243,11 +251,6 @@ footer p{padding: 5px 6px;}
 
     .bg-white{background-color: white;}
 
-    .imgSize{
-        width:4.5rem;
-        height:100%;
-    }
-
     a{
         color: black;
         text-decoration: none;
@@ -255,11 +258,12 @@ footer p{padding: 5px 6px;}
     }
 
     .menu{
-        list-style: none;
+
+       list-style: none;
 
         font-family: 'Escoredream';
         font-weight: 200;
-        font-size: 0.95rem;
+        font-size: 0.76rem;
         
     }
 
@@ -293,6 +297,32 @@ footer p{padding: 5px 6px;}
         font-family: 'BonmyeongjoSourceHanSerif';
         font-weight: 200;
         font-size: 0.6rem;
+    }
+
+
+
+    .logo-pc .col1{ width: 18%; }
+
+    .logo-pc .col2{width: 28%;}
+
+    .mov-down9{
+   
+        position: absolute;
+        top:10px;
+    }
+
+    .imgsizeBox{
+        width: 100%;
+    }
+
+    .imgsize{
+        width: 110%;
+        object-fit: contain;
+    }
+
+    .imglogo{
+        width: 14%;
+        object-fit: contain;
     }
 
 
